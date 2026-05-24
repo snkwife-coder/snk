@@ -1,0 +1,9 @@
+{
+  "name": "professional-pdf-editor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local React PDF editor using PDF.js, pdf-lib, and fabric.js.",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
